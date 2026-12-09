@@ -1,7 +1,7 @@
 site_name: OpenWeather API Documentation
 site_url: https://douglasebhoman.com/openweather-docs/
 site_author: Douglas Ebhoman
-site_description: A practical getting started guide for the OpenWeather REST API — written for anyone, not just developers.
+site_description: A practical getting started guide for the OpenWeather REST API, written for anyone, not just developers.
 
 repo_name: Douglasebhoman/openweather-docs
 repo_url: https://github.com/Douglasebhoman/openweather-docs
@@ -31,6 +31,7 @@ nav:
   - Home: index.md
   - Prerequisites: prerequisites.md
   - Authentication: authentication.md
+  - Your First Request in Postman: postman.md
   - Endpoints: endpoints.md
   - Reading the Response: response.md
   - Error Handling: errors.md

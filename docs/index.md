@@ -1,11 +1,11 @@
 # OpenWeather API Documentation
 
-This guide was written for anyone who has never used an API before 
-and wants to retrieve real, live weather data without needing a 
+This guide was written for anyone who has never used an API before
+and wants to retrieve real, live weather data without needing a
 coding background.
 
-The official OpenWeather documentation is written for developers. 
-This guide is written for everyone else — if you can use a web 
+The official OpenWeather documentation is written for developers.
+This guide is written for everyone else. If you can use a web
 browser, you can follow this guide.
 
 ## What You Will Learn
@@ -24,15 +24,15 @@ browser, you can follow this guide.
 
 ## Quick Start
 
-Get the current weather for London:
+Get the current weather for London. Copy this line, replace
+`YOUR_API_KEY` with your own key, and paste it into your browser
+or into Postman:
+
 ```
-GET https://api.openweathermap.org/data/2.5/weather
-  ?q=London
-  &appid=YOUR_API_KEY
-  &units=metric
+https://api.openweathermap.org/data/2.5/weather?q=London&appid=YOUR_API_KEY&units=metric
 ```
 
-A successful response looks like this:
+A successful response looks like this, shortened for clarity:
 ```json
 {
     "name": "London",
@@ -50,15 +50,24 @@ A successful response looks like this:
 
 | Section | What It Covers |
 |---------|---------------|
+| Prerequisites | What you need before you start |
 | Authentication | How to get and use your API key |
+| Your First Request in Postman | Sending a request step by step |
 | Endpoints | The URL structure and available parameters |
 | Reading the Response | What each field in the response means |
 | Error Handling | What goes wrong and how to fix it |
+| Troubleshooting | Answers to the most common problems |
 | Quick Reference | A one-page summary of everything |
 
 ---
 
 !!! tip
-    Never used an API before? Start with the 
-    [Authentication](authentication.md) page — it takes less than 
+    Never used an API before? Start with the
+    [Authentication](authentication.md) page. It takes less than
     5 minutes to set up.
+
+## Revision History
+
+**December 2026:** revised after a documentation review. Added the
+Postman walkthrough, made every request copyable, fixed a wrong link
+and aligned the reference pages with each other.

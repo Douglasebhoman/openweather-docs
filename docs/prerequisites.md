@@ -10,11 +10,11 @@ Each item is free and takes less than 5 minutes to set up.
 | Web browser | To access Postman and OpenWeather | Already on your computer |
 | OpenWeather account | To get your API key | [openweathermap.org](https://openweathermap.org) |
 | Postman account | To send API requests | [postman.com](https://postman.com) |
-| Internet connection | To call the API | — |
+| Internet connection | To call the API | Not applicable |
 
 ## No Coding Required
 
-This guide uses Postman — a visual tool that lets you send API 
+This guide uses Postman, a visual tool that lets you send API 
 requests without writing any code. If you are comfortable using 
 a web browser, you can follow this guide.
 

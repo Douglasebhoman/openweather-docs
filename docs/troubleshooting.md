@@ -9,8 +9,8 @@ the OpenWeather API and how to fix them.
 New API keys take up to **2 hours** to activate. Wait and try again.
 
 ### I copied my key correctly but still get 401
-Check for accidental spaces before or after the key when pasting it 
-into Postman. Even one extra space will cause a 401 error.
+Check for accidental spaces before or after the key when pasting it
+into Postman. See [Your First Request in Postman](postman.md). Even one extra space will cause a 401 error.
 
 ---
 
@@ -62,4 +62,4 @@ only appear when precipitation is actually occurring.
 ## Still Stuck?
 
 - Check the [OpenWeather FAQ](https://openweathermap.org/faq)
-- Check the [OpenWeather API Status](https://openweathermap.org/api/history-api-full-archive)
+- Contact the [OpenWeather support centre](https://openweathermap.org/support-centre)

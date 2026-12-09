@@ -8,27 +8,25 @@ https://api.openweathermap.org/data/2.5/weather
 ```
 
 ## Full Request Example
+
+Copy this line and replace `YOUR_API_KEY` with your own key:
 ```
-https://api.openweathermap.org/data/2.5/weather
-  ?q=London,uk
-  &appid=YOUR_API_KEY
-  &units=metric
+https://api.openweathermap.org/data/2.5/weather?q=London,uk&appid=YOUR_API_KEY&units=metric
 ```
 
 ## Required Parameters
 
 | Parameter | Description |
 |-----------|-------------|
-| q | City name (e.g. London or London,uk) |
+| q, or lat and lon | City name (for example London or London,uk), or coordinates |
 | appid | Your API key |
 
 ## Optional Parameters
 
 | Parameter | Description | Default |
 |-----------|-------------|---------|
-| units | metric / imperial / standard | standard |
+| units | metric, imperial or standard | standard |
 | lang | Language for descriptions | en |
-| lat & lon | Coordinates instead of city name | — |
 
 ## Status Codes
 
@@ -47,5 +45,5 @@ https://api.openweathermap.org/data/2.5/weather
 - [OpenWeather Pricing](https://openweathermap.org/price)
 
 !!! tip
-    Bookmark this page for quick access whenever you are working 
-    with the OpenWeather API!
+    Bookmark this page for quick access whenever you are working
+    with the OpenWeather API.
