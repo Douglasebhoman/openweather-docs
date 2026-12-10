@@ -27,11 +27,18 @@ GET https://api.openweathermap.org/data/2.5/weather
 | imperial | Fahrenheit | mph |
 
 ## Example Request
+
+Copy this line and replace `YOUR_API_KEY` with your own key:
 ```
-https://api.openweathermap.org/data/2.5/weather
-  ?q=Prague
-  &appid=YOUR_API_KEY
-  &units=metric
+https://api.openweathermap.org/data/2.5/weather?q=Prague&appid=YOUR_API_KEY&units=metric
+```
+
+The same request split into its parts, for explanation only:
+```
+https://api.openweathermap.org/data/2.5/weather   the endpoint
+?q=Prague                                         the city
+&appid=YOUR_API_KEY                               your API key
+&units=metric                                     temperatures in Celsius
 ```
 
 !!! tip

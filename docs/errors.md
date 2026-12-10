@@ -5,11 +5,11 @@ response with an error code and a message explaining what happened.
 
 ## Common Error Responses
 
-### 401 — Unauthorized
+### 401: Unauthorized
 ```json
 {
     "cod": 401,
-    "message": "Invalid API key."
+    "message": "Invalid API key. Please see https://openweathermap.org/faq#error401 for more info."
 }
 ```
 
@@ -19,7 +19,7 @@ response with an error code and a message explaining what happened.
 
 ---
 
-### 404 — Not Found
+### 404: Not Found
 ```json
 {
     "cod": "404",
@@ -33,7 +33,7 @@ response with an error code and a message explaining what happened.
 
 ---
 
-### 429 — Too Many Requests
+### 429: Too Many Requests
 ```json
 {
     "cod": 429,
@@ -48,12 +48,12 @@ if this happens frequently.
 
 ---
 
-### 500 — Server Error
+### 500: Server Error
 
 **Cause:** Something went wrong on OpenWeather's end.
 
-**Fix:** Wait 30 seconds and try again. If it persists, check the 
-OpenWeather status page.
+**Fix:** Wait 30 seconds and try again. If it persists, contact the
+[OpenWeather support centre](https://openweathermap.org/support-centre).
 
 ## Error Code Summary
 
@@ -66,5 +66,7 @@ OpenWeather status page.
 | 500 | Server error | Retry after 30 seconds |
 
 !!! tip
-    Always check the `cod` field in every response before processing 
-    the data — even if the HTTP status looks fine.
+    Always check the `cod` field in every response before processing
+    the data, even if the HTTP status looks fine. The API returns `cod`
+    as a number in some responses (`200`, `401`) and as text in others
+    (`"404"`), so compare it as text.
